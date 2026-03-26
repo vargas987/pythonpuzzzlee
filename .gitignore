@@ -1,0 +1,14 @@
+# Entorno virtual
+.venv/
+__pycache__/
+*.pyc
+
+# Archivos de PyCharm
+.idea/
+
+# Caché de pytest
+.pytest_cache/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
